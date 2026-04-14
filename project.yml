@@ -1,0 +1,31 @@
+name: CineLens
+options:
+  bundleIdPrefix: com.ryankaya
+  deploymentTarget:
+    iOS: "16.2"
+  xcodeVersion: "15.0"
+targets:
+  CineLens:
+    type: application
+    platform: iOS
+    sources:
+      - CineLens
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.cinelens
+        SWIFT_VERSION: 5.9
+        TARGETED_DEVICE_FAMILY: "1,2"
+        DEVELOPMENT_TEAM: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    info:
+      path: CineLens/Info.plist
+      properties:
+        NSCameraUsageDescription: "CineLens needs camera access to capture photos."
+        NSMicrophoneUsageDescription: "CineLens needs microphone access for video recording."
+        NSPhotoLibraryAddUsageDescription: "CineLens saves captured photos to your library."
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    entitlements:
+      path: CineLens/CineLens.entitlements
